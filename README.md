@@ -20,7 +20,7 @@ I build practical software that turns raw information into something people can 
 - **Web & Frontend:** TypeScript, JavaScript, React 19, Vite, D3.js, HTML5, CSS3
 - **Backend & Data:** Python, FastAPI, Flask, PostgreSQL, SQLite, SQLAlchemy, Alembic
 - **Mobile & Vision:** Kotlin, Android (MVVM, Room), YOLOv8, OpenCV, EasyOCR
-- **Testing:** Pytest, Vitest, Playwright, Jest, Android Instrumented Tests, `node:test`
+- **Testing:** Pytest, Vitest, Playwright, Android Instrumented Tests
 
 ---
 
