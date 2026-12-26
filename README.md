@@ -21,8 +21,3 @@ I build practical software that turns raw information into something people can 
 - **Backend & Data:** Python, FastAPI, Flask, PostgreSQL, SQLite, SQLAlchemy, Alembic
 - **Mobile & Vision:** Kotlin, Android (MVVM, Room), YOLOv8, OpenCV, EasyOCR
 - **Testing:** Pytest, Vitest, Playwright, Android Instrumented Tests
-
----
-
-#### Currently Exploring
-- **Smart Download Manager** — Next system in progress
